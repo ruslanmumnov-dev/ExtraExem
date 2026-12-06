@@ -1,0 +1,14 @@
+C:\Users\PC\Desktop\C#\ExtraExem\bin\Debug\net10.0\ExtraExem.exe
+C:\Users\PC\Desktop\C#\ExtraExem\bin\Debug\net10.0\ExtraExem.deps.json
+C:\Users\PC\Desktop\C#\ExtraExem\bin\Debug\net10.0\ExtraExem.runtimeconfig.json
+C:\Users\PC\Desktop\C#\ExtraExem\bin\Debug\net10.0\ExtraExem.dll
+C:\Users\PC\Desktop\C#\ExtraExem\bin\Debug\net10.0\ExtraExem.pdb
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ExtraExem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ExtraExem.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ExtraExem.AssemblyInfo.cs
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ExtraExem.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ExtraExem.dll
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\refint\ExtraExem.dll
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ExtraExem.pdb
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ExtraExem.genruntimeconfig.cache
+C:\Users\PC\Desktop\C#\ExtraExem\obj\Debug\net10.0\ref\ExtraExem.dll
